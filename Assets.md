@@ -1,0 +1,1 @@
+Most of the assets are taken from here: https://wallpapers-clan.com/sticker-png/category/animals/
